@@ -1,7 +1,7 @@
 {
   "name": "@repoxcode/secret",
   "version": "1.0.0",
-  "description": "Library for decrypt and endcrypt javascript or typescript code",
+  "description": "Library for decrypt and encrypt javascript or typescript code",
   "main": "./dist/index.js",
   "module": "./dist/index.mjs",
   "types": "./dist/index.d.ts",
